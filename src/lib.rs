@@ -20,7 +20,7 @@ impl Counts {
 
 /// Counts like `wc`: lines are newline characters, words are runs of non-whitespace.
 
-pub fn count(text: &str) -> Coints {
+pub fn count(text: &str) -> Counts {
     if text.is_empty() {
         return Counts::default();
     }
