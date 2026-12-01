@@ -1,0 +1,7 @@
+[package]
+name = "tallyrs"
+version = "0.1.0"
+edition = "2021"
+description = "Counts lines, words, characters and bytes, like wc"
+
+[dependencies]
