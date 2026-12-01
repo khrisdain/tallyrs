@@ -19,14 +19,18 @@ impl Counts {
 }
 
 /// Counts like `wc`: lines are newline characters, words are runs of non-whitespace.
-pub fn count(text:&str)->Counts{
-    if text.len() == 0 {
+
+pub fn count(text: &str) -> Coints {
+    if text.is_empty() {
         return Counts::default();
     }
-    return Counts {
+    counts {
         lines: text.matches('\n').count(),
         words: text.split_whitespace().count(),
         chars: text.chars().count(),
-        bytes: text.len(),
-    };
+        bytes: text.len(), 
+    }
+        
+        
 }
+    
