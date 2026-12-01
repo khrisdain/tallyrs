@@ -25,8 +25,6 @@ pub fn count(text: &str) -> Counts {
     Counts {
         lines: text.matches('\n').count(),
         words: text.split_whitespace().count(),
-        chars: text.chars().count(),
-        bytes: text.len(), 
-    }        
+        bytes: text.len(),
+    }
 }
-    
